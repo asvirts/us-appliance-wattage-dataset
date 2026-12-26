@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "dataset": "us-appliance-wattage-dataset",
+    "version": "2027.01",
+    "last_verified": "2026-12-25",
+    "source": "WattReady",
+    "source_url": "https://wattready.app",
+    "license": "CC-BY-4.0",
+    "record_count": 6
+  },
+  "records": [
+    {
+      "id": "southwest",
+      "name": "US Southwest",
+      "peak_sun_hours": 6,
+      "states_example": "AZ, NV, NM, SoCal, West TX"
+    },
+    {
+      "id": "mountain-west",
+      "name": "Mountain West & Plains",
+      "peak_sun_hours": 5.2,
+      "states_example": "CO, UT, WY, KS, OK"
+    },
+    {
+      "id": "southeast",
+      "name": "US Southeast",
+      "peak_sun_hours": 4.9,
+      "states_example": "FL, GA, NC, SC, TN, East TX"
+    },
+    {
+      "id": "midwest",
+      "name": "Midwest & Great Lakes",
+      "peak_sun_hours": 4.3,
+      "states_example": "IL, OH, MI, MN, WI, MO"
+    },
+    {
+      "id": "northeast",
+      "name": "Northeast & Mid-Atlantic",
+      "peak_sun_hours": 4,
+      "states_example": "NY, PA, MA, NJ, VA, ME"
+    },
+    {
+      "id": "pacific-nw",
+      "name": "Pacific Northwest",
+      "peak_sun_hours": 3.5,
+      "states_example": "WA, OR, North ID"
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-appliance-wattage-dataset",
+  "title": "2027 US Appliance Wattage, Portable Power Station & State Solar Dataset",
+  "description": "Structured reference dataset of US appliance running/starting wattages, CPAP power draw, LiFePO4 portable power station specs, and state electricity & peak sun hours.",
+  "version": "2027.01",
+  "homepage": "https://wattready.app",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2027 US Appliance Wattage, Portable Power Station & State Solar Dataset",
+      "path": "https://wattready.app"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us_appliance_wattages",
+      "path": "data/us_appliance_wattages.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "43 detailed US home, medical, and RV appliances with running watts, starting surge watts, voltage, and daily Wh.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "appliance_name",
+            "type": "string"
+          },
+          {
+            "name": "short_name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "nominal_voltage",
+            "type": "integer"
+          },
+          {
+            "name": "running_watts",
+            "type": "integer"
+          },
+          {
+            "name": "starting_watts",
+            "type": "integer"
+          },
+          {
+            "name": "surge_multiplier",
+            "type": "number"
+          },
+          {
+            "name": "wattage_range_label",
+            "type": "string"
+          },
+          {
+            "name": "typical_hours_per_day",
+            "type": "number"
+          },
+          {
+            "name": "estimated_daily_wh",
+            "type": "integer"
+          },
+          {
+            "name": "duty_cycle_note",
+            "type": "string"
+          },
+          {
+            "name": "requires_hardwire_or_240v",
+            "type": "boolean"
+          },
+          {
+            "name": "wattready_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "home_and_rv_presets",
+      "path": "data/home_and_rv_presets.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "23 standard home outage and RV boondocking appliance wattage presets.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "context",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "running_watts",
+            "type": "integer"
+          },
+          {
+            "name": "starting_watts",
+            "type": "integer"
+          },
+          {
+            "name": "default_hours_per_day",
+            "type": "number"
+          },
+          {
+            "name": "estimated_daily_wh",
+            "type": "integer"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cpap_power_consumption",
+      "path": "data/cpap_power_consumption.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "4 popular CPAP/BiPAP machines with base wattage, pressure scaling, humidifier, and heated tube draws.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "base_watts_at_10cm_h2o",
+            "type": "integer"
+          },
+          {
+            "name": "watts_per_cm_above_10",
+            "type": "number"
+          },
+          {
+            "name": "humidifier_watts",
+            "type": "integer"
+          },
+          {
+            "name": "heated_tube_watts",
+            "type": "integer"
+          },
+          {
+            "name": "supports_humidifier",
+            "type": "boolean"
+          },
+          {
+            "name": "supports_heated_tube",
+            "type": "boolean"
+          },
+          {
+            "name": "dc_voltage",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "portable_power_stations",
+      "path": "data/portable_power_stations.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "29 LiFePO4 portable power stations with Wh capacity, AC output, surge, solar input, weight, and 240V split-phase support.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "capacity_wh",
+            "type": "integer"
+          },
+          {
+            "name": "max_expandable_wh",
+            "type": "integer"
+          },
+          {
+            "name": "continuous_watts",
+            "type": "integer"
+          },
+          {
+            "name": "surge_watts",
+            "type": "integer"
+          },
+          {
+            "name": "solar_input_max_w",
+            "type": "integer"
+          },
+          {
+            "name": "weight_lbs",
+            "type": "number"
+          },
+          {
+            "name": "wh_per_lb",
+            "type": "number"
+          },
+          {
+            "name": "chemistry",
+            "type": "string"
+          },
+          {
+            "name": "cycle_life",
+            "type": "integer"
+          },
+          {
+            "name": "approx_price_usd",
+            "type": "integer"
+          },
+          {
+            "name": "usd_per_wh",
+            "type": "number"
+          },
+          {
+            "name": "has_regulated_12v_dc",
+            "type": "boolean"
+          },
+          {
+            "name": "ups_switchover_ms",
+            "type": "integer"
+          },
+          {
+            "name": "voltage_output",
+            "type": "string"
+          },
+          {
+            "name": "is_legacy_model",
+            "type": "boolean"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us_state_solar_and_electricity",
+      "path": "data/us_state_solar_and_electricity.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "16 major US states with residential electricity rates (EIA), monthly kWh, and seasonal peak sun hours (NREL).",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "state_abbr",
+            "type": "string"
+          },
+          {
+            "name": "reference_cities",
+            "type": "string"
+          },
+          {
+            "name": "avg_rate_cents_kwh",
+            "type": "number"
+          },
+          {
+            "name": "avg_monthly_kwh",
+            "type": "integer"
+          },
+          {
+            "name": "avg_monthly_bill_usd",
+            "type": "integer"
+          },
+          {
+            "name": "annual_peak_sun_hours",
+            "type": "number"
+          },
+          {
+            "name": "summer_peak_sun_hours",
+            "type": "number"
+          },
+          {
+            "name": "winter_peak_sun_hours",
+            "type": "number"
+          },
+          {
+            "name": "primary_outage_risks",
+            "type": "string"
+          },
+          {
+            "name": "recommended_daily_kwh",
+            "type": "number"
+          },
+          {
+            "name": "recommended_autonomy_days",
+            "type": "integer"
+          },
+          {
+            "name": "wattready_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us_solar_regions",
+      "path": "data/us_solar_regions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "6 US regional average peak sun hour benchmarks.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "peak_sun_hours",
+            "type": "number"
+          },
+          {
+            "name": "states_example",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

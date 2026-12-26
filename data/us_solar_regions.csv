@@ -1,0 +1,7 @@
+id,name,peak_sun_hours,states_example
+southwest,US Southwest,6,"AZ, NV, NM, SoCal, West TX"
+mountain-west,Mountain West & Plains,5.2,"CO, UT, WY, KS, OK"
+southeast,US Southeast,4.9,"FL, GA, NC, SC, TN, East TX"
+midwest,Midwest & Great Lakes,4.3,"IL, OH, MI, MN, WI, MO"
+northeast,Northeast & Mid-Atlantic,4,"NY, PA, MA, NJ, VA, ME"
+pacific-nw,Pacific Northwest,3.5,"WA, OR, North ID"

@@ -1,0 +1,24 @@
+id,context,name,category,running_watts,starting_watts,default_hours_per_day,estimated_daily_wh,notes
+refrigerator,home,Refrigerator (Standard),Kitchen,180,1200,8,1440,Compressor cycles ~33% of the day (8 hrs active run time).
+chest-freezer,home,Chest Freezer,Kitchen,120,800,6,720,Well-insulated chest freezers cycle 5–7 hrs/day.
+wifi-router,home,Wi-Fi Router & Modem,Electronics,20,20,24,480,
+laptop,home,Laptop & Phone Charging,Electronics,65,65,6,390,
+led-lights,home,LED Room Lights (6 bulbs),Electronics,60,60,6,360,
+cpap,home,CPAP Machine (No Humidifier),Medical,40,45,8,320,
+sump-pump,home,Sump Pump (1/2 HP),HVAC & Water,800,2100,2,1600,High inductive motor startup surge (~2.5–3x running watts).
+window-ac,home,"Window AC (8,000 BTU)",HVAC & Water,900,2200,6,5400,
+portable-ac,home,"Portable AC (10,000 BTU)",HVAC & Water,1150,2500,6,6900,Single-hose units run near peak watts continuously; dual-hose inverter models use ~25% less.
+space-heater,home,Electric Space Heater,HVAC & Water,1500,1500,4,6000,Resistive heating load; draws steady maximum wattage.
+microwave,home,Microwave Oven (1000W),Kitchen,1200,1400,0.5,600,
+well-pump,home,Submersible Well Pump (1 HP),HVAC & Water,1200,3400,1.5,1800,Often requires 240V split-phase or high-surge inverter.
+gas-furnace-blower,home,Gas Furnace Blower Motor,HVAC & Water,600,1800,8,4800,Burner runs on natural gas/propane; blower fan + igniter need 120V AC (often hardwired).
+oxygen-concentrator,home,Home Oxygen Concentrator (5L),Medical,350,500,16,5600,Continuous medical compressor load; verify pure sine wave & backup redundancy.
+rv-12v-fridge,rv,12V Compressor Fridge (85L),RV & Off-Grid,55,110,8,440,Cycles roughly 35% of the day in moderate weather.
+maxxair-fan,rv,MaxxAir Roof Vent Fan,RV & Off-Grid,25,35,10,250,
+starlink-mini,rv,Starlink Mini (DC Powered),RV & Off-Grid,30,45,8,240,
+starlink-standard,rv,Starlink Standard Gen 3 (AC),RV & Off-Grid,65,100,8,520,
+rv-laptops,rv,Laptop & Mobile Devices (2x),RV & Off-Grid,90,90,5,450,
+rv-water-pump,rv,12V Fresh Water Pump,RV & Off-Grid,75,120,0.5,38,
+induction-cooktop,rv,Single-Burner Induction Cooktop,RV & Off-Grid,1400,1500,0.75,1050,
+diesel-heater,rv,12V Diesel Air Heater,RV & Off-Grid,35,140,8,280,"Glow plug pulls ~120–140W for 3 minutes on startup, then ~25–35W."
+rv-led-lights,rv,12V Interior LED Lights,RV & Off-Grid,20,20,5,100,

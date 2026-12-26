@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "dataset": "us-appliance-wattage-dataset",
+    "version": "2027.01",
+    "last_verified": "2026-12-25",
+    "source": "WattReady",
+    "source_url": "https://wattready.app",
+    "license": "CC-BY-4.0",
+    "record_count": 23
+  },
+  "records": [
+    {
+      "id": "refrigerator",
+      "context": "home",
+      "name": "Refrigerator (Standard)",
+      "category": "Kitchen",
+      "running_watts": 180,
+      "starting_watts": 1200,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 1440,
+      "notes": "Compressor cycles ~33% of the day (8 hrs active run time)."
+    },
+    {
+      "id": "chest-freezer",
+      "context": "home",
+      "name": "Chest Freezer",
+      "category": "Kitchen",
+      "running_watts": 120,
+      "starting_watts": 800,
+      "default_hours_per_day": 6,
+      "estimated_daily_wh": 720,
+      "notes": "Well-insulated chest freezers cycle 5–7 hrs/day."
+    },
+    {
+      "id": "wifi-router",
+      "context": "home",
+      "name": "Wi-Fi Router & Modem",
+      "category": "Electronics",
+      "running_watts": 20,
+      "starting_watts": 20,
+      "default_hours_per_day": 24,
+      "estimated_daily_wh": 480,
+      "notes": ""
+    },
+    {
+      "id": "laptop",
+      "context": "home",
+      "name": "Laptop & Phone Charging",
+      "category": "Electronics",
+      "running_watts": 65,
+      "starting_watts": 65,
+      "default_hours_per_day": 6,
+      "estimated_daily_wh": 390,
+      "notes": ""
+    },
+    {
+      "id": "led-lights",
+      "context": "home",
+      "name": "LED Room Lights (6 bulbs)",
+      "category": "Electronics",
+      "running_watts": 60,
+      "starting_watts": 60,
+      "default_hours_per_day": 6,
+      "estimated_daily_wh": 360,
+      "notes": ""
+    },
+    {
+      "id": "cpap",
+      "context": "home",
+      "name": "CPAP Machine (No Humidifier)",
+      "category": "Medical",
+      "running_watts": 40,
+      "starting_watts": 45,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 320,
+      "notes": ""
+    },
+    {
+      "id": "sump-pump",
+      "context": "home",
+      "name": "Sump Pump (1/2 HP)",
+      "category": "HVAC & Water",
+      "running_watts": 800,
+      "starting_watts": 2100,
+      "default_hours_per_day": 2,
+      "estimated_daily_wh": 1600,
+      "notes": "High inductive motor startup surge (~2.5–3x running watts)."
+    },
+    {
+      "id": "window-ac",
+      "context": "home",
+      "name": "Window AC (8,000 BTU)",
+      "category": "HVAC & Water",
+      "running_watts": 900,
+      "starting_watts": 2200,
+      "default_hours_per_day": 6,
+      "estimated_daily_wh": 5400,
+      "notes": ""
+    },
+    {
+      "id": "portable-ac",
+      "context": "home",
+      "name": "Portable AC (10,000 BTU)",
+      "category": "HVAC & Water",
+      "running_watts": 1150,
+      "starting_watts": 2500,
+      "default_hours_per_day": 6,
+      "estimated_daily_wh": 6900,
+      "notes": "Single-hose units run near peak watts continuously; dual-hose inverter models use ~25% less."
+    },
+    {
+      "id": "space-heater",
+      "context": "home",
+      "name": "Electric Space Heater",
+      "category": "HVAC & Water",
+      "running_watts": 1500,
+      "starting_watts": 1500,
+      "default_hours_per_day": 4,
+      "estimated_daily_wh": 6000,
+      "notes": "Resistive heating load; draws steady maximum wattage."
+    },
+    {
+      "id": "microwave",
+      "context": "home",
+      "name": "Microwave Oven (1000W)",
+      "category": "Kitchen",
+      "running_watts": 1200,
+      "starting_watts": 1400,
+      "default_hours_per_day": 0.5,
+      "estimated_daily_wh": 600,
+      "notes": ""
+    },
+    {
+      "id": "well-pump",
+      "context": "home",
+      "name": "Submersible Well Pump (1 HP)",
+      "category": "HVAC & Water",
+      "running_watts": 1200,
+      "starting_watts": 3400,
+      "default_hours_per_day": 1.5,
+      "estimated_daily_wh": 1800,
+      "notes": "Often requires 240V split-phase or high-surge inverter."
+    },
+    {
+      "id": "gas-furnace-blower",
+      "context": "home",
+      "name": "Gas Furnace Blower Motor",
+      "category": "HVAC & Water",
+      "running_watts": 600,
+      "starting_watts": 1800,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 4800,
+      "notes": "Burner runs on natural gas/propane; blower fan + igniter need 120V AC (often hardwired)."
+    },
+    {
+      "id": "oxygen-concentrator",
+      "context": "home",
+      "name": "Home Oxygen Concentrator (5L)",
+      "category": "Medical",
+      "running_watts": 350,
+      "starting_watts": 500,
+      "default_hours_per_day": 16,
+      "estimated_daily_wh": 5600,
+      "notes": "Continuous medical compressor load; verify pure sine wave & backup redundancy."
+    },
+    {
+      "id": "rv-12v-fridge",
+      "context": "rv",
+      "name": "12V Compressor Fridge (85L)",
+      "category": "RV & Off-Grid",
+      "running_watts": 55,
+      "starting_watts": 110,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 440,
+      "notes": "Cycles roughly 35% of the day in moderate weather."
+    },
+    {
+      "id": "maxxair-fan",
+      "context": "rv",
+      "name": "MaxxAir Roof Vent Fan",
+      "category": "RV & Off-Grid",
+      "running_watts": 25,
+      "starting_watts": 35,
+      "default_hours_per_day": 10,
+      "estimated_daily_wh": 250,
+      "notes": ""
+    },
+    {
+      "id": "starlink-mini",
+      "context": "rv",
+      "name": "Starlink Mini (DC Powered)",
+      "category": "RV & Off-Grid",
+      "running_watts": 30,
+      "starting_watts": 45,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 240,
+      "notes": ""
+    },
+    {
+      "id": "starlink-standard",
+      "context": "rv",
+      "name": "Starlink Standard Gen 3 (AC)",
+      "category": "RV & Off-Grid",
+      "running_watts": 65,
+      "starting_watts": 100,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 520,
+      "notes": ""
+    },
+    {
+      "id": "rv-laptops",
+      "context": "rv",
+      "name": "Laptop & Mobile Devices (2x)",
+      "category": "RV & Off-Grid",
+      "running_watts": 90,
+      "starting_watts": 90,
+      "default_hours_per_day": 5,
+      "estimated_daily_wh": 450,
+      "notes": ""
+    },
+    {
+      "id": "rv-water-pump",
+      "context": "rv",
+      "name": "12V Fresh Water Pump",
+      "category": "RV & Off-Grid",
+      "running_watts": 75,
+      "starting_watts": 120,
+      "default_hours_per_day": 0.5,
+      "estimated_daily_wh": 38,
+      "notes": ""
+    },
+    {
+      "id": "induction-cooktop",
+      "context": "rv",
+      "name": "Single-Burner Induction Cooktop",
+      "category": "RV & Off-Grid",
+      "running_watts": 1400,
+      "starting_watts": 1500,
+      "default_hours_per_day": 0.75,
+      "estimated_daily_wh": 1050,
+      "notes": ""
+    },
+    {
+      "id": "diesel-heater",
+      "context": "rv",
+      "name": "12V Diesel Air Heater",
+      "category": "RV & Off-Grid",
+      "running_watts": 35,
+      "starting_watts": 140,
+      "default_hours_per_day": 8,
+      "estimated_daily_wh": 280,
+      "notes": "Glow plug pulls ~120–140W for 3 minutes on startup, then ~25–35W."
+    },
+    {
+      "id": "rv-led-lights",
+      "context": "rv",
+      "name": "12V Interior LED Lights",
+      "category": "RV & Off-Grid",
+      "running_watts": 20,
+      "starting_watts": 20,
+      "default_hours_per_day": 5,
+      "estimated_daily_wh": 100,
+      "notes": ""
+    }
+  ]
+}
